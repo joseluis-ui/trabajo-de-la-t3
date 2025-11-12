@@ -1,0 +1,8 @@
+C:\Users\josel\Documents\practica\ejercicio 2\ejercicio 2\ConsoleApp1\ejercicio de la t3\ejercicio de la t3\bin\Debug\ejercicio de la t3.exe.config
+C:\Users\josel\Documents\practica\ejercicio 2\ejercicio 2\ConsoleApp1\ejercicio de la t3\ejercicio de la t3\bin\Debug\ejercicio de la t3.exe
+C:\Users\josel\Documents\practica\ejercicio 2\ejercicio 2\ConsoleApp1\ejercicio de la t3\ejercicio de la t3\bin\Debug\ejercicio de la t3.pdb
+C:\Users\josel\Documents\practica\ejercicio 2\ejercicio 2\ConsoleApp1\ejercicio de la t3\ejercicio de la t3\obj\Debug\ejercicio de la t3.csproj.AssemblyReference.cache
+C:\Users\josel\Documents\practica\ejercicio 2\ejercicio 2\ConsoleApp1\ejercicio de la t3\ejercicio de la t3\obj\Debug\ejercicio de la t3.csproj.CoreCompileInputs.cache
+C:\Users\josel\Documents\practica\ejercicio 2\ejercicio 2\ConsoleApp1\ejercicio de la t3\ejercicio de la t3\obj\Debug\ejercicio de la t3.exe
+C:\Users\josel\Documents\practica\ejercicio 2\ejercicio 2\ConsoleApp1\ejercicio de la t3\ejercicio de la t3\obj\Debug\ejercicio de la t3.pdb
+C:\Users\josel\Documents\practica\ejercicio 2\ejercicio 2\ConsoleApp1\ejercicio de la t3\ejercicio de la t3\obj\Debug\ejercicio de la t3.exe.config
